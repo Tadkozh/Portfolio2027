@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="assets/favicon.ico"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta property="og:title" content="Portfolio Franck Cario"/>
+  <meta property="og:type" content="siteweb"/>
+  <meta property="og:url" content="https://portfolio.infodocbib.net/"/>
+  <meta property="og:image" content="assets/opengraph.jpg"/>
+  <meta property="og:description" content="Bonjour à tous, je suis Franck Cario, développeur web. Découvrez mes travaux"/>
+
+  <title>Portfolio Cario</title>
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Reading progress bar -->
+  <div class="scroll-indicator"></div>
+  <main class="content">
+    <!-- La progress bar s'arrête juste avant la section Contact-->
+
+    <!-- Btn menu burger -->
+
+    <div class="btn-rond-menu">
+      <div class="cont-ligne">
+        <div class="ligne-unique"></div>
+      </div>
+    </div>
+
+    <!-- Navigation verticale -->
+
+    <nav class="nav-gauche">
+      <div class="blocs-menu">
+        <div class="cercle-portrait">
+          <img src="assets/Ident2022.png" alt="portrait img">
+        </div>
+      </div>
+      <div class="blocs-menu">
+        <span class="nav-menu-item">
+          <a href="#accueil">Accueil</a>
+        </span>
+      </div>
+      <div class="blocs-menu">
+        <span class="nav-menu-item">
+          <a href="#pres">Présentation</a>
+        </span>
+      </div>
+      <div class="blocs-menu">
+        <span class="nav-menu-item">
+          <a href="#port">Portfolio</a>
+        </span>
+      </div>
+      <div class="blocs-menu">
+        <span class="nav-menu-item">
+          <a href="#range">Compétences</a>
+        </span>
+      </div>
+
+    </nav>
+
+    <!-- Section Accueil -->
+
+    <section class="accueil" id="accueil">
+      <h1>Bienvenue</h1>
+      <p class="txt-animation1"></p>
+      <p class="txt-animation2"></p>
+      <a href="#port" class="btn-acc btn-acc1">Portfolio</a>
+      <a href="https://infodocbib.net/" class="btn-acc btn-acc2" target="_blank">Blog pro</a>
+      <a href="https://infodocbib.net/CarioCV.pdf" class="btn-acc btn-acc2" target="_blank">CV (pdf)</a>
+
+      <div class="medias">
+        <a href="https://github.com/Tadkozh/" target="blank">
+          <div class="media media1">
+            <img src="assets/github.svg" alt="github icône" class="icone-medias">
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/franck-cario-infodocbib/" target="blank">
+          <div class="media media2">
+            <img src="assets/linkedin.svg" alt="github icône" class="icone-medias">
+          </div>
+        </a>
+        <a href="https://twitter.com/infodocbib/" target="blank">
+          <div class="media media3">
+            <img src="assets/twitter.svg" alt="linkedin icône" class="icone-medias">
+          </div>
+        </a>
+        <a href="https://www.facebook.com/infodocbib/" target="blank">
+          <div class="media media4">
+            <img src="assets/facebook.svg" alt="twitter icône" class="icone-medias">
+          </div>
+        </a>
+      </div>
+
+      <a href="#pres">
+        <div class="btn-rond">
+          <img src="assets/arrowDown.svg" alt="logo flèche bas" class="logo-btn-rond-acc">
+        </div>
+      </a>
+    </section>
+
+    <!-- Section Présentation -->
+
+    <section class="presentation" id="pres">
+      <h2 class="titre-pres">Qui je suis</h2>
+
+		  <div class="container-presentation">
+        <div class="fond-forme"></div>
+        <div class="pres-gauche">
+          <h3>Un développeur Web ayant le sens de l'organisation et du travail en équipe</h3>
+          <hr>
+          <p>Venant du monde de la gestion de l’information après des études en biologie, je me suis reconverti comme développeur web front React.</p>
+          <br>
+          <p>Ayant terminé avec succès ma formation de développeur web de la <a href="https://www.wildcodeschool.com/fr-FR/formations/formation-developpeur-web" target="_blank">Wild Code School</a>, où j'ai pris part à plusieurs projets en équipe avec Git, je me spécialise sur React avec le programme React Mastery. L'étape suivante de ma roadmap sera TypeScript.</p>
+          <br>Autonome et rigoureux, passionné ayant la soif d'apprendre, j’aime le travail bien fait et le code optimisé.</p>
+        </div>
+          <div class="pres-droite">
+            <ul class="liste-presentation">
+              <li class="item-liste i1">
+                <span class="chiffre-style">1.</span>
+                <p class="txt-liste">HTML/CSS/JavaScript/TypeScript</p>
+              </li>
+              <li class="item-liste i2">
+                <span class="chiffre-style">2.</span>
+                <p class="txt-liste">Développeur Front : React</p>
+              </li>
+              <li class="item-liste i3">
+                <span class="chiffre-style">3.</span>
+                <p class="txt-liste">Développeur Back : Express</p>
+              </li>
+            </ul>
+          </div>
+      </div>
+
+    </section>
+
+    <!-- Section Portfolio -->
+
+    <section class="portfolio" id="port">
+      <h2 class="titre-port">Projets</h2>
+      <div class="cont-portfolio">
+        <!-- vague1 -->
+
+        <div class="item vague1">
+          <div class="cont-img-port">
+            <img src="assets/2023MangAnime.png" alt="img portfolio">
+          </div>
+          <h3>REACT - MangAnime 2023</h3>
+          <p>Mise en images de l'API graphQL <a href="https://anilist.co/">Anilist</a>, backend complémentaire sous Firebase - <b>En équipe</b></p>
+          <a href="https://manganimerm.netlify.app/" target="_blank" class="btn-projets">Découvrez le projet</a>
+        </div>
+
+        <div class="item vague1">
+          <div class="cont-img-port">
+            <img src="assets/2022SeeYouNextTrip.png" alt="img portfolio">
+          </div>
+          <h3>See You Next Trip 2022</h3>
+          <p>Deux sites pour une startup agence de voyage basée à Nantes - Wordpress</p>
+          <a href="assets/2022-07screencapture-see-you-next-trip.png" target="_blank" class="btn-projets">Découvrez le projet</a>
+        </div>
+
+        <div class="item vague1">
+          <div class="cont-img-port">
+            <img src="assets/2022MerciFrancois.jpg" alt="img portfolio">
+          </div>
+          <h3>REACT - Merci François 2022</h3>
+          <p>Site de remerciement à notre formateur de la Wild Code School - <b>En équipe</b></p>
+          <a href="https://merci-francois.vercel.app/" target="_blank" class="btn-projets">Découvrez le projet</a>
+        </div>
+
+        <!-- vague2 -->
+
+        <div class="item vague2">
+          <div class="cont-img-port">
+            <img src="assets/2022divin.png" alt="Divin 34">
+          </div>
+          <h3>EXPRESS + REACT - Divin 2022</h3>
+          <p>Site de commande de produits locaux pour des restaurateurs sur Montpellier - <b>En équipe</b></p>
+          <a href="https://github.com/Tadkozh/remote-fr-lemuriens-divin-frontend" target="_blank" class="btn-projets">(Github privé)</a>
+          <!-- <a href="https://github.com/Tadkozh/remote-fr-lemuriens-divin-backend" target="_blank" class="btn-projets">Github back</a> -->
+        </div>
+
+        <div class="item vague2">
+          <div class="cont-img-port">
+            <img src="assets/testsTDD.gif" alt="Music TDD">
+          </div>
+          <h3>EXPRESS - Music 2021</h3>
+          <p>Réalisation d'une API back en Test Driven Development (<a href="https://www.journaldunet.fr/web-tech/guide-de-l-entreprise-digitale/1443842-test-driven-development-tout-sur-le-developpement-pilote-par-le-test/">TDD</a>) à l'aide de Express</p>
+          <a href="https://github.com/Tadkozh/ExpressMusic" target="_blank" class="btn-projets">Github</a>
+        </div>
+
+        <div class="item vague2">
+          <div class="cont-img-port">
+            <img src="assets/2021game.png" alt="Wild Games">
+          </div>
+          <h3>REACT - Wild Games 2021</h3>
+          <p>Mise en images de l'API REST <a href="https://apis.wilders.dev/wild-games">Wild Games</a> de la Wild Code School</p>
+          <a href="https://github.com/Tadkozh/Wild-Games" target="_blank" class="btn-projets">Github</a>
+        </div>
+
+        <!-- vague3 -->
+
+        <div class="item vague3">
+          <div class="cont-img-port">
+            <img src="assets/2021flow.png" alt="Flow">
+          </div>
+          <h3>REACT - Flow 2021</h3>
+          <p>Hackathon WCS <b>En équipe</b>. Thème : la musique. Choix de l'API publique REST de <a href="https://www.last.fm/api">LastFM</a></p>
+          <a href="https://github.com/Francescosaverio1989/Flow" target="_blank" class="btn-projets">Github</a>
+        </div>
+
+        <div class="item vague3">
+          <div class="cont-img-port">
+            <img src="assets/2021snapeat.png" alt="Snap-Eat">
+          </div>
+          <h3>REACT - Snap-Eat 2021</h3>
+          <p>Projet <b>En équipe</b> à la Wild Code School. Mise en images de l'API publique <a href="https://world.openfoodfacts.org/data">Open Food Facts</a></p>
+          <a href="https://github.com/Tadkozh/smoothy-P2" target="_blank" class="btn-projets">Github</a>
+        </div>
+
+        <div class="item vague3">
+          <div class="cont-img-port">
+            <img src="assets/2010infodocbib.png" alt="Infodocbib">
+          </div>
+          <h3>Infodocbib depuis 2010</h3>
+          <p>13 ans de rédactionnel pro, comme bibliothécaire, puis développeur web - Wordpress</p>
+          <a href="https://infodocbib.net/" target="_blank" class="btn-projets">Découvrez le projet</a>
+        </div>
+
+        <!-- vague4 -->
+
+        <div class="item vague4">
+          <div class="cont-img-port">
+            <img src="assets/2004bagadelven.png" alt="Bagad Elven">
+          </div>
+          <h3>Bagad Elven depuis 2004</h3>
+          <p>Depuis <a href="https://bagad-elven.bzh/mediatheque/vie-du-site/217-bagad-elven-20-ans-sur-la-toile-2002-2022" target="_blank">20 ans</a>, ce site associatif est en évolution constante - Joomla</p>
+          <a href="https://bagad-elven.bzh" target="_blank" class="btn-projets">Découvrez le projet</a>
+        </div>
+
+        <div class="item vague4">
+          <div class="cont-img-port">
+            <img src="assets/2017idravoile.png" alt="Idravoile">
+          </div>
+          <h3>Idravoile 2017</h3>
+          <p>Site de location d’un voilier. Reprise d’un site existant pour le rendre administrable - Wordpress</p>
+          <a href="pdf/2017IdraVoile.pdf" target="_blank" class="btn-projets">Rapport</a>
+        </div>
+
+        <div class="item vague4">
+          <div class="cont-img-port">
+            <img src="assets/2020burger.png" alt="Burger Code">
+          </div>
+          <h3>Burger Code 2020 SQL / PHP</h3>
+          <p>Un menu de restaurant burger, avec front office, back office, et base de données</p>
+          <a href="https://burger.infodocbib.net" target="_blank" class="btn-projets">Découvrez le projet</a>
+        </div>
+
+        <!-- vague5 -->
+
+        <div class="item vague5">
+          <div class="cont-img-port">
+            <img src="assets/2020serpent.jpg" alt="Snake">
+          </div>
+          <h3>Snake 2020 JS</h3>
+          <p>Le célèbre jeu du serpent mangeur de pommes, codé en pur JavaScript ES6</p>
+          <a href="https://serpent.infodocbib.net" target="_blank" class="btn-projets">Découvrez le projet</a>
+        </div>
+
+        <div class="item vague5">
+          <div class="cont-img-port">
+            <img src="assets/2020actrices.png" alt="Top actrices">
+          </div>
+          <h3>Top actrices 2020 JS</h3>
+          <p>Découverte de la manipulation du DOM via jQuery, encore présent dans bien des projets</p>
+          <a href="https://actrices.infodocbib.net" target="_blank" class="btn-projets">Découvrez le projet</a>
+        </div>
+
+        <div class="item vague5">
+          <div class="cont-img-port">
+            <img src="assets/2021citylight.png" alt="City light">
+          </div>
+          <h3>City light 2021</h3>
+          <p>Projet <b>En équipe</b> à la Wild Code School. Ma partie : page Lyon et le responsive de l'accueil</p>
+          <a href="https://rodolphebeloncle.github.io/city-light/" target="_blank" class="btn-projets">Découvrez le projet</a>
+        </div>
+
+        <!-- vague6 -->
+
+        <div class="item vague6">
+          <div class="cont-img-port">
+            <img src="assets/2021colchis.png" alt="Colchide">
+          </div>
+          <h3>Kingdom of Colchis 2021</h3>
+          <p>Petit projet pour entrer à la Wild Code School, ayant servi de support pour l'entretien technique</p>
+          <a href="https://wcscolchis.infodocbib.net" target="_blank" class="btn-projets">Découvrez le projet</a>
+        </div>
+
+        <div class="item vague6">
+          <div class="cont-img-port">
+            <img src="assets/2016HermineDragon.png" alt="L'hermine et le dragon">
+          </div>
+          <h3>L'hermine et le dragon 2016</h3>
+          <p>Carnet de voyage dans le cadre du projet individuel à Buroscope</p>
+          <!-- <a href="https://infodocbib.net/2016/10/lhermine-et-le-dragon/" class="btn-projets" target="_blank">Présentation</a> -->
+          <a href="https://hermine.infodocbib.net" target="_blank" class="btn-projets">Découvrez le projet</a>
+      </div>
+
+      <div class="item vague6">
+        <div class="cont-img-port">
+          <img src="assets/2011GDBois.png" alt="GD BOIS">
+        </div>
+        <h3>Menuiserie GD Bois 2011-2023</h3>
+        <p>Landévant (56) Gestion du projet et installation de l'architecture en HTML5/CSS3/JS</p>
+        <a href="https://gdbois.infodocbib.net" target="_blank" class="btn-projets">Découvrez le projet</a>
+      </div>
+            
+      <!-- vague7 -->
+
+      <div class="item vague7">
+        <div class="cont-img-port">
+          <img src="assets/2011Mediapasc.png" alt="img La Poste">
+        </div>
+        <h3>Intranet La Poste 2011</h3>
+        <p>Vannes (56) Mise en œuvre du portail Intranet des 6 Centres d’appel de La Poste, sur Sharepoint</p>
+        <a href="https://infodocbib.net/2011/10/mediapasc-2-la-securite-informatique-en-entreprise/" target="_blank" class="btn-projets">Présentation</a>
+      </div>
+
+      <div class="item vague7">
+        <div class="cont-img-port">
+          <img src="assets/2002SIRH.jpg" alt="img sncf">
+        </div>
+        <h3>Intranet SNCF 2002</h3>
+        <p>Lyon (69) Étude de l’Intranet du SI des RH en vue de sa transformation en portail.</p>
+        <a href="pdf/2002SIRH.pdf" target="_blank" class="btn-projets">Rapport</a>
+      </div>
+    </div>
+
+    </section>
+    
+    <!-- Section Présentation2 -->
+    <section class="section-range" id="range">
+    
+	<h2 class="titre-pres">Compétences</h2>
+
+	<div class="container-presentation">
+		<div>&nbsp;</div>
+		<div style="padding: 0 10%">
+		
+			<p style="font-weight: bold; font-style: italic">Logiciels de gestion de contenu</p>
+			<p>Il y a 20 ans, j'ai créé mon premier site web avec le CMS <b style="color: yellow">Joomla</b>, pour une association. J'ai ensuite créé un blog professionnel avec <b style="color: yellow">Wordpress</b>, il y a 13 ans (Et les deux fonctionnent toujours).</p>
+			<p>Rapidement, j'ai du utiliser <b style="color: yellow">HTML</b> pour certaines parties, ainsi que des <b style="color: yellow">outils de publication</b> pour les visuels.</p>
+      <p>Avec les années, j'ai dû résoudre un multitude de problèmes, qui m'ont amené à mettre les mains dans le <b style="color: yellow">SQL</b> puis dans le <b style="color: yellow">PHP</b>, qui sous-tendent les CMS.</p>
+			<p>&nbsp;</p>
+			<p style="font-weight: bold; font-style: italic">Intégrateur web</p>
+			<p>Grâce à une formation chez Buroscope, je suis ensuite devenu un expert en <b style="color: yellow">CSS</b> et en <b style="color: yellow">responsive</b>, et très sensibilisé à <b style="color: yellow">l'UX/UI</b> et au <b style="color: yellow">SEO</b>, ainsi qu'aux problématiques d'<b style="color: yellow">écoconception web</b>, d'<b style="color: yellow">accessibilité</b> et de <b style="color: yellow">cyber-sécurité</b></p>
+			<p>&nbsp;</p>
+			<p style="font-weight: bold; font-style: italic">Développeur web</p>
+			<p>Plus tard, j'ai découvert l'importance qu'avaient prise <b style="color: yellow">JavaScript</b> et de ses frameworks. J'ai alors boosté mes savoirs autodidactes avec le bootcamp de la Wild Code School, notamment par <b>plusieurs projets en équipe</b> où j'ai pratiqué :<b style="color: yellow">
+        <ul style="padding: 0 20%">
+          <li>bash</li>
+          <li>Git/Github</li>
+          <li>npm/node</li>
+          <li>API REST et GraphQL</li>
+          <li>Tests</li>
+          <li>Express et Firebase</li>
+          <li>React</li>
+        </ul>
+      </b>Depuis je continue à évoluer, avec <b style="color: yellow">TypeScript</b>, <b style="color: yellow">NextJS</b> et les <b style="color: yellow">server components</b> en ligne de mire.</p>
+			
+			<p>&nbsp;</p>
+			<p>Ce sont toutes ces compétences accumulées sur le temps long que je me propose de mettre à votre service aujourd'hui.</p>
+
+			<p>&nbsp;</p>
+      <p style="text-align: center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" height="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="Github" title="Github" height="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="NodeJS" title="NodeJS" height="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" height="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" height="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" alt="Jest" title="Jest" height="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" title="Firebase" height="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="ExpressJS" title="ExpressJS" height="100">      
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS" title="ReactJS" height="100">
+      
+    </p>
+
+		</div>
+		
+		<div>&nbsp;</div>
+          
+          </div>
+	
+    </section>
+    
+
+    <!-- Section Présentation -->
+
+    <!-- <section class="section-range" id="range">
+        <h2 class="titre-exp">Mes compétences</h2>    
+        <div class="grille-skill">    
+    
+          <div class="range-cont">
+            <p class="label-skill">HTML / CSS</p>
+            <p class="number-skill">90%</p>
+            <div class="barre-skill b1"></div>
+            <div class="barre-grises"></div>
+          </div>
+          <div class="range-cont">
+            <p class="label-skill">JavaScript / ES6</p>
+            <p class="number-skill">85%</p>
+            <div class="barre-skill b2"></div>
+            <div class="barre-grises"></div>
+          </div>
+          <div class="range-cont">
+            <p class="label-skill">React JS</p>
+            <p class="number-skill">75%</p>
+            <div class="barre-skill b3"></div>
+            <div class="barre-grises"></div>
+          </div>    
+    
+          <div class="range-cont">
+            <p class="label-skill">Express JS</p>
+            <p class="number-skill">70%</p>
+            <div class="barre-skill b4"></div>
+            <div class="barre-grises"></div>
+          </div>
+          <div class="range-cont">
+            <p class="label-skill">Wordpress</p>
+            <p class="number-skill">90%</p>
+            <div class="barre-skill b5"></div>
+            <div class="barre-grises"></div>
+          </div>
+          <div class="range-cont">
+            <p class="label-skill">Git / GitHub</p>
+            <p class="number-skill">75%</p>
+            <div class="barre-skill b6"></div>
+            <div class="barre-grises"></div>
+          </div>
+
+        </div>
+
+    </section> -->
+
+  <!-- La progress bar s'arrête juste avant la section Contact-->
+  </main>
+
+    <footer>
+    	Tous droits réservés &copy; 
+    </footer>
+    
+    <!-- ScrollMagic https://cdnjs.com/libraries/ScrollMagic -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/ScrollMagic.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/plugins/animation.gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/plugins/debug.addIndicators.min.js"></script>
+    <!-- GreenSock https://cdnjs.com/libraries/gsap -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+
+    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+
+    <script src="app.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <!-- Screeb tag -->
+    <script type="text/javascript">
+        (function (s,c,r,ee,b) {
+          s['ScreebObject']=r;s[r]=s[r]||function(){(s[r].q=s[r].q||[]).push(arguments)};
+          b=c.createElement('script');b.type='text/javascript';
+          b.id=r;b.src=ee;b.async=1;c.getElementsByTagName("head")[0].appendChild(b);
+        }(window,document,'$screeb','https://t.screeb.app/tag.js'));
+      
+        $screeb('init', 'e427a55f-1d59-407a-b8b6-dcb1e03bbf77');
+  </script>
+  <!-- End of Screeb tag -->
+  
+  <!-- Footer date -->
+	<script>
+		// Set variable to current date and time
+		const today = new Date();
+		// recover the year
+		const year = today.getFullYear()
+
+		//let footer = document.getElementById('footer');
+		let footer = document.querySelector('footer');
+		let newP = document.createElement('span')
+		newP.textContent = `${year} - Conception et réalisation : Franck CARIO`;
+		footer.append(newP);
+	</script>      
+	<!-- <?php echo date('Y'); ?> -->
+  <!-- End of Footer date -->
+
+</body>
+
+</html>
